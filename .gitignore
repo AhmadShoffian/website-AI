@@ -1,0 +1,33 @@
+# build output
+dist/
+# generated types
+.astro/
+
+# dependencies
+node_modules/
+
+# logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+
+# environment variables
+.env
+.env.production
+
+# macOS-specific files
+.DS_Store
+
+# jetbrains setting folder
+.idea/
+
+.repoprompt/
+playwright-report/
+test-results/
+docs/PRD.txt
+docs/features/venue_comparison_spec.md
+docs/features/venue_comparison_user_story.md
+docs/advanced-search-spec.md
+docs/mockup.jsx
